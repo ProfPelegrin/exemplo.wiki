@@ -12,13 +12,13 @@ O modelo de documentação seguirá as seguintes regras:
 * A Activity deverá conter um cabeçalho, com comentários javadoc(/** */), informando o autor (@author) e uma descrição da tela, os frameworks ou bibliotecas utilizadas e os links de modelos, conforme exemplo 1;
 * Os métodos utilizados deverão seguir comentários javadoc informando uma descrição, todos os parâmetros e retornos explicados. Na descrição, Explicar a lógica do método.
 
-`   /**
-     * @author Carlos pelegrin
-     *
-     * Esta activity exibe uma lista de dispositivos conectados
-     * utiliza ReciclerView e Cardview
-     *
-     * @see RecyclerView
-     * @link https://developer.android.com/guide/topics/ui/layout/recyclerview
-     */`
 > Exemplo 1
+`/**
+* @author Carlos pelegrin
+*
+* Esta activity exibe uma lista de dispositivos conectados
+* utiliza ReciclerView e Cardview
+*
+* @see RecyclerView
+* @link https://developer.android.com/guide/topics/ui/layout/recyclerview
+*/`
