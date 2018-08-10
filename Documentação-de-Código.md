@@ -14,7 +14,8 @@ O modelo de documentação seguirá as seguintes regras:
 
 > Exemplo 1
 
-` /**
+`
+/**
 * @author Carlos pelegrin
 *
 * Esta activity exibe uma lista de dispositivos conectados
@@ -22,4 +23,5 @@ O modelo de documentação seguirá as seguintes regras:
 *
 * @see RecyclerView
 * @link https://developer.android.com/guide/topics/ui/layout/recyclerview
-*/ `
+*/
+`
