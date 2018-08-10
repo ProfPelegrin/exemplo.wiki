@@ -13,6 +13,7 @@ O modelo de documentação seguirá as seguintes regras:
 * Os métodos utilizados deverão seguir comentários javadoc informando uma descrição, todos os parâmetros e retornos explicados. Na descrição, Explicar a lógica do método.
 
 > Exemplo 1
+
 `/**
 * @author Carlos pelegrin
 *
