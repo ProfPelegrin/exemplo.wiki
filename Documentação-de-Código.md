@@ -1,5 +1,5 @@
 # Introdução
-Está página tem por objetivo definir os modelos de documentação para códigos utilizados no projeto ABCx.
+Está página tem por objetivo definir os modelos de documentação para códigos utilizados no projeto ABCx.  
 A documentação de código será separada em: Documentação para código Android e Documentação para código Arduíno; separadas por seções neste documento.
 
 ## Código para Android
