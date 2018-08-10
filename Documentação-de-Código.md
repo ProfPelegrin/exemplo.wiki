@@ -13,13 +13,14 @@ O modelo de documentação seguirá as seguintes regras:
 * Os métodos utilizados deverão seguir comentários javadoc informando uma descrição, todos os parâmetros e retornos explicados. Na descrição, Explicar a lógica do método.
 
 > Exemplo 1
-
-`/**`
-`* @author Carlos Pelegrin`
-`*`
-`* Esta activity exibe uma lista de dispositivos conectados`
-`* utiliza ReciclerView e Cardview`
-`*`
-`* @see RecyclerView`
-`* @link https://developer.android.com/guide/topics/ui/layout/recyclerview`
-`*/`
+```java
+/**
+* @author Carlos Pelegrin
+*
+* Esta activity exibe uma lista de dispositivos conectados
+* utiliza ReciclerView e Cardview
+*
+* @see RecyclerView
+* @link https://developer.android.com/guide/topics/ui/layout/recyclerview
+*/
+```
