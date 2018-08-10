@@ -14,14 +14,12 @@ O modelo de documentação seguirá as seguintes regras:
 
 > Exemplo 1
 
-`
-/**
-* @author Carlos pelegrin
-*
-* Esta activity exibe uma lista de dispositivos conectados
-* utiliza ReciclerView e Cardview
-*
-* @see RecyclerView
-* @link https://developer.android.com/guide/topics/ui/layout/recyclerview
-*/
-`
+`/**`
+`* @author Carlos Pelegrin`
+`*`
+`* Esta activity exibe uma lista de dispositivos conectados`
+`* utiliza ReciclerView e Cardview`
+`*`
+`* @see RecyclerView`
+`* @link https://developer.android.com/guide/topics/ui/layout/recyclerview`
+`*/`
